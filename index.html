@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetNova — Cuidado com amor e ciência</title>
+    <meta name="description" content="PetNova pet shop em Florianópolis. Banho e tosa, consultas veterinárias, hotel para pets e loja de produtos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navegação principal">
+        <div class="container nav-inner">
+            <a href="#hero" class="logo" aria-label="PetNova — Página inicial">
+                <svg class="logo-paw" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <ellipse cx="9"  cy="13" rx="5.5" ry="7"   fill="#38BDF8"/>
+                    <ellipse cx="20" cy="8"  rx="5.5" ry="7"   fill="#38BDF8"/>
+                    <ellipse cx="31" cy="13" rx="5.5" ry="7"   fill="#38BDF8"/>
+                    <path d="M20 38 C10 38 6 28 6 22 C6 15 13 10 20 10 C27 10 34 15 34 22 C34 28 30 38 20 38Z" fill="#38BDF8"/>
+                </svg>
+                <span class="logo-text">Pet<span class="accent">Nova</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks" role="list">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#contato" class="btn-nav">Agendar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+
+            <!-- Decorações de fundo com position:absolute -->
+            <div class="hero-deco hero-deco--glow-top"    aria-hidden="true"></div>
+            <div class="hero-deco hero-deco--glow-bottom" aria-hidden="true"></div>
+            <div class="hero-deco hero-deco--grid"        aria-hidden="true"></div>
+
+            <div class="container hero-grid">
+
+                <!-- Conteúdo textual -->
+                <div class="hero-content">
+                    <span class="badge" aria-label="Destaque">🐾 O melhor cuidado para o seu pet</span>
+
+                    <h1 class="hero-title" id="hero-title">
+                        Seu pet merece<br>
+                        <span class="accent">amor de verdade</span><br>
+                        e cuidado expert
+                    </h1>
+
+                    <p class="hero-sub">
+                        Na PetNova combinamos carinho, tecnologia e profissionalismo
+                        para garantir a saúde e a felicidade do seu melhor amigo.
+                    </p>
+
+                    <div class="hero-ctas">
+                        <a href="#contato" class="btn btn--primary">Agendar consulta</a>
+                        <a href="#servicos" class="btn btn--outline">Ver serviços</a>
+                    </div>
+
+                    <div class="hero-numbers" role="list" aria-label="Números da empresa">
+                        <div class="hero-number" role="listitem">
+                            <strong>3.000+</strong>
+                            <span>Pets atendidos</span>
+                        </div>
+                        <div class="hero-number" role="listitem">
+                            <strong>5+</strong>
+                            <span>Anos de experiência</span>
+                        </div>
+                        <div class="hero-number" role="listitem">
+                            <strong>4.9★</strong>
+                            <span>Avaliação média</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Elemento visual com position relative/absolute -->
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="hero-visual__ring hero-visual__ring--outer"></div>
+                    <div class="hero-visual__ring hero-visual__ring--inner"></div>
+
+                    <svg class="hero-paw" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="36"  cy="52"  rx="22" ry="28" fill="#38BDF8" opacity="0.9"/>
+                        <ellipse cx="80"  cy="32"  rx="22" ry="28" fill="#38BDF8" opacity="0.9"/>
+                        <ellipse cx="124" cy="52"  rx="22" ry="28" fill="#38BDF8" opacity="0.9"/>
+                        <path d="M80 152 C44 152 24 124 24 100 C24 70 52 48 80 48 C108 48 136 70 136 100 C136 124 116 152 80 152Z" fill="#38BDF8" opacity="0.9"/>
+                    </svg>
+
+                    <!-- Cartões flutuantes sobrepostos (position:absolute) -->
+                    <div class="float-card float-card--left">
+                        <span class="float-card__icon">🏥</span>
+                        <span>Veterinário disponível</span>
+                    </div>
+                    <div class="float-card float-card--right">
+                        <span class="float-card__icon">⭐</span>
+                        <span>4.9 / 5 avaliação</span>
+                    </div>
+                    <div class="float-card float-card--bottom">
+                        <span class="float-card__icon">✅</span>
+                        <span>Atendimento 7 dias</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== SOBRE ===== -->
+        <section class="about" id="sobre" aria-labelledby="about-title">
+            <div class="container about-grid">
+
+                <div class="about-text fade-in">
+                    <span class="badge">Sobre nós</span>
+                    <h2 class="section-title" id="about-title">
+                        Uma história de amor<br><span class="accent">pelos animais</span>
+                    </h2>
+                    <p>
+                        Fundada em 2018 em Florianópolis, SC, a PetNova nasceu da paixão de dois veterinários
+                        que queriam oferecer algo diferente: um espaço moderno, acolhedor e de alta qualidade
+                        para os pets e seus tutores.
+                    </p>
+                    <p>
+                        Acreditamos que cada animal é único e merece cuidado personalizado. Nossa equipe
+                        multidisciplinar combina experiência clínica com as mais modernas técnicas de
+                        bem-estar animal, sempre com muito carinho.
+                    </p>
+                    <a href="#contato" class="btn btn--primary">Fale conosco</a>
+                </div>
+
+                <div class="about-stats fade-in" role="list" aria-label="Indicadores">
+                    <article class="stat-card" role="listitem">
+                        <span class="stat-card__icon" aria-hidden="true">🐾</span>
+                        <strong class="stat-number" data-target="3000">0</strong>
+                        <span class="stat-label">Pets atendidos</span>
+                    </article>
+                    <article class="stat-card" role="listitem">
+                        <span class="stat-card__icon" aria-hidden="true">📅</span>
+                        <strong class="stat-number" data-target="5">0</strong>
+                        <span class="stat-label">Anos de experiência</span>
+                    </article>
+                    <article class="stat-card" role="listitem">
+                        <span class="stat-card__icon" aria-hidden="true">👨‍⚕️</span>
+                        <strong class="stat-number" data-target="15">0</strong>
+                        <span class="stat-label">Profissionais</span>
+                    </article>
+                    <article class="stat-card" role="listitem">
+                        <span class="stat-card__icon" aria-hidden="true">⭐</span>
+                        <strong class="stat-number" data-target="4.9">0</strong>
+                        <span class="stat-label">Avaliação média</span>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== SERVIÇOS ===== -->
+        <section class="services" id="servicos" aria-labelledby="services-title">
+            <div class="container">
+
+                <header class="section-header fade-in">
+                    <span class="badge">O que oferecemos</span>
+                    <h2 class="section-title" id="services-title">
+                        Nossos <span class="accent">Serviços</span>
+                    </h2>
+                    <p class="section-sub">Cuidado completo para o seu melhor amigo em um só lugar</p>
+                </header>
+
+                <div class="services-grid" role="list">
+
+                    <article class="service-card fade-in" role="listitem">
+                        <div class="service-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="10" y="30" width="44" height="22" rx="6" fill="#38BDF8" fill-opacity=".15" stroke="#38BDF8" stroke-width="2"/>
+                                <path d="M10 36h44" stroke="#38BDF8" stroke-width="2"/>
+                                <path d="M20 30V20a12 12 0 0 1 24 0v10" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="32" cy="41" r="4" fill="#38BDF8"/>
+                                <path d="M22 52v3M42 52v3" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Banho &amp; Tosa</h3>
+                        <p>Higiene e beleza com produtos premium, totalmente seguros para cães e gatos de todos os portes.</p>
+                        <span class="service-card__price">A partir de R$&nbsp;60</span>
+                    </article>
+
+                    <article class="service-card fade-in" role="listitem">
+                        <div class="service-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="18" y="10" width="28" height="36" rx="5" fill="#38BDF8" fill-opacity=".15" stroke="#38BDF8" stroke-width="2"/>
+                                <path d="M27 28h10M32 23v10" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+                                <circle cx="32" cy="52" r="4" fill="#38BDF8"/>
+                                <path d="M28 46v2" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Consultas Veterinárias</h3>
+                        <p>Atendimento clínico completo com veterinários especialistas. Prevenção, diagnóstico e tratamento.</p>
+                        <span class="service-card__price">A partir de R$&nbsp;120</span>
+                    </article>
+
+                    <article class="service-card fade-in" role="listitem">
+                        <div class="service-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 34L32 14l22 20v20H10V34Z" fill="#38BDF8" fill-opacity=".15" stroke="#38BDF8" stroke-width="2"/>
+                                <rect x="24" y="38" width="16" height="16" rx="2" stroke="#38BDF8" stroke-width="2"/>
+                                <path d="M32 38v16" stroke="#38BDF8" stroke-width="2"/>
+                                <circle cx="32" cy="30" r="4" fill="#38BDF8"/>
+                            </svg>
+                        </div>
+                        <h3>Hotel para Pets</h3>
+                        <p>Hospedagem confortável e segura enquanto você viaja. Monitoramento 24 h e atividades diárias.</p>
+                        <span class="service-card__price">A partir de R$&nbsp;80/dia</span>
+                    </article>
+
+                    <article class="service-card fade-in" role="listitem">
+                        <div class="service-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M14 22h36l-4 30H18L14 22Z" fill="#38BDF8" fill-opacity=".15" stroke="#38BDF8" stroke-width="2"/>
+                                <path d="M22 22l2-10h16l2 10" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M24 34h16M26 42h12" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Loja de Produtos</h3>
+                        <p>Ração premium, brinquedos, acessórios e tudo que seu pet precisa. Entrega disponível.</p>
+                        <span class="service-card__price">Produtos variados</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTATO ===== -->
+        <section class="contact" id="contato" aria-labelledby="contact-title">
+            <div class="container">
+
+                <header class="section-header fade-in">
+                    <span class="badge">Entre em contato</span>
+                    <h2 class="section-title" id="contact-title">
+                        Agende uma <span class="accent">Visita</span>
+                    </h2>
+                    <p class="section-sub">Preencha o formulário e entraremos em contato em até 24 horas</p>
+                </header>
+
+                <div class="contact-wrapper">
+
+                    <address class="contact-info fade-in">
+                        <h3>Informações de contato</h3>
+
+                        <div class="contact-item">
+                            <span class="contact-item__icon" aria-hidden="true">📍</span>
+                            <div>
+                                <strong>Endereço</strong>
+                                <p>Rua das Flores, 123 — Centro<br>Florianópolis, SC — 88000-000</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-item__icon" aria-hidden="true">📞</span>
+                            <div>
+                                <strong>Telefone</strong>
+                                <p>(48) 3333-4444<br>(48) 99999-8888 (WhatsApp)</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-item__icon" aria-hidden="true">✉️</span>
+                            <div>
+                                <strong>E-mail</strong>
+                                <p>contato@petnova.com.br</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-item__icon" aria-hidden="true">🕐</span>
+                            <div>
+                                <strong>Horário de atendimento</strong>
+                                <p>Seg–Sex: 8h às 20h<br>Sáb: 8h às 18h &nbsp;|&nbsp; Dom: 9h às 14h</p>
+                            </div>
+                        </div>
+                    </address>
+
+                    <form class="contact-form fade-in" id="contactForm" novalidate aria-label="Formulário de contato">
+
+                        <div class="form-group">
+                            <label for="name">Nome completo <span aria-hidden="true">*</span></label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Seu nome completo"
+                                required
+                                autocomplete="name"
+                                aria-required="true"
+                                aria-describedby="nameError"
+                            >
+                            <span class="error-msg" id="nameError" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail <span aria-hidden="true">*</span></label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="seu@email.com"
+                                required
+                                autocomplete="email"
+                                aria-required="true"
+                                aria-describedby="emailError"
+                            >
+                            <span class="error-msg" id="emailError" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefone / WhatsApp</label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="(48) 99999-9999"
+                                autocomplete="tel"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Serviço de interesse <span aria-hidden="true">*</span></label>
+                            <select
+                                id="service"
+                                name="service"
+                                required
+                                aria-required="true"
+                                aria-describedby="serviceError"
+                            >
+                                <option value="">Selecione um serviço</option>
+                                <option value="banho-tosa">Banho &amp; Tosa</option>
+                                <option value="consulta">Consulta Veterinária</option>
+                                <option value="hotel">Hotel para Pets</option>
+                                <option value="loja">Loja de Produtos</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                            <span class="error-msg" id="serviceError" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensagem</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                placeholder="Conte-nos sobre seu pet e o que precisa..."
+                                rows="4"
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--full">
+                            <span class="btn-text">Enviar mensagem</span>
+                            <span class="btn-loading" aria-hidden="true" hidden>Enviando…</span>
+                        </button>
+
+                        <div class="form-success" id="formSuccess" role="alert" aria-live="polite" hidden>
+                            ✅ Mensagem enviada! Entraremos em contato em breve.
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <a href="#hero" class="logo" aria-label="PetNova — Topo da página">
+                        <svg class="logo-paw" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <ellipse cx="9"  cy="13" rx="5.5" ry="7"   fill="#38BDF8"/>
+                            <ellipse cx="20" cy="8"  rx="5.5" ry="7"   fill="#38BDF8"/>
+                            <ellipse cx="31" cy="13" rx="5.5" ry="7"   fill="#38BDF8"/>
+                            <path d="M20 38 C10 38 6 28 6 22 C6 15 13 10 20 10 C27 10 34 15 34 22 C34 28 30 38 20 38Z" fill="#38BDF8"/>
+                        </svg>
+                        <span class="logo-text">Pet<span class="accent">Nova</span></span>
+                    </a>
+                    <p>Cuidado com amor, qualidade com ciência. O melhor para o seu pet está aqui.</p>
+                </div>
+
+                <nav aria-label="Links rápidos">
+                    <h4>Links rápidos</h4>
+                    <ul>
+                        <li><a href="#hero">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <nav aria-label="Serviços">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#servicos">Banho &amp; Tosa</a></li>
+                        <li><a href="#servicos">Consultas Veterinárias</a></li>
+                        <li><a href="#servicos">Hotel para Pets</a></li>
+                        <li><a href="#servicos">Loja de Produtos</a></li>
+                    </ul>
+                </nav>
+
+                <address class="footer-contact">
+                    <h4>Contato</h4>
+                    <p>📍 Rua das Flores, 123 — Florianópolis, SC</p>
+                    <p>📞 (48) 3333-4444</p>
+                    <p>✉️ contato@petnova.com.br</p>
+                    <p>🕐 Seg–Sex: 8h às 20h</p>
+                </address>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 PetNova. Todos os direitos reservados.</p>
+                <p>Desenvolvido com ❤️ para os pets de Florianópolis</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
